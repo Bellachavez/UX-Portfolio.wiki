@@ -24,11 +24,8 @@ Describe Process
 
 ## Projects
 * List of projects
-1. UX 1 P1 | Login Flow
-2. UX 1 P2 | VCD Website
-3. UX 1 P3 | Final project (Heuristics)
-4. UX 2 P1 | PUB Audit
-5. UX 2 P2 | Toy/Game
-6. UX 2 P3 | Inn Connect
-7. UX 2 P4 | Dashboard
-8. BFA | Love goggles
+1. UX 1 P2 | VCD Website
+2. UX 1 P3 | Final project (Heuristics)
+3. UX 2 P2 | Toy/Game
+4. UX 2 P3 | Inn Connect
+5. BFA | Love goggles
